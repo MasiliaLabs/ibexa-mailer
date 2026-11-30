@@ -4,6 +4,9 @@ All notable changes to `masilia/ibexa-mailer` are documented here. The format fo
 
 ## [Unreleased]
 
+### Changed
+- README: the badges and the sections the other Masilia packages have (AI agent skill, the Masilia packages, compatibility, download); the install command is `composer require masilia/ibexa-mailer:^0.1@beta` while only betas exist.
+
 ## [0.1.0-beta.1] - 2026-11-30
 
 First public version, a beta: the API of the contracts and the table `masilia_mail_transport` may still change before 0.1.0.

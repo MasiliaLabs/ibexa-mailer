@@ -1,5 +1,11 @@
 # masilia/ibexa-mailer
 
+[![CI](https://github.com/MasiliaLabs/ibexa-mailer/actions/workflows/ci.yml/badge.svg)](https://github.com/MasiliaLabs/ibexa-mailer/actions/workflows/ci.yml)
+[![Latest version](https://img.shields.io/packagist/v/masilia/ibexa-mailer.svg)](https://packagist.org/packages/masilia/ibexa-mailer)
+[![Downloads](https://img.shields.io/packagist/dt/masilia/ibexa-mailer.svg)](https://packagist.org/packages/masilia/ibexa-mailer/stats)
+[![PHP](https://img.shields.io/packagist/php-v/masilia/ibexa-mailer.svg)](https://packagist.org/packages/masilia/ibexa-mailer)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 The mail transport of an Ibexa DXP 5 project, set **in the admin** instead of environment variables. It sits on Symfony Mailer and its bridges: one transport per site of the registry of [`masilia/ibexa-sites`](https://github.com/MasiliaLabs/ibexa-sites), plus a default one, and the `MAILER_DSN` of the project as the fallback.
 
 Today the whole mail of a project (the newsletter, the forms, the confirmation mails) goes through the one `framework.mailer.dsn`. Changing the provider, rotating a password or giving one site its own sender service means editing the environment and deploying. With this package an administrator does it on a page of the admin, and the next mail uses it.
@@ -27,8 +33,10 @@ Today the whole mail of a project (the newsletter, the forms, the confirmation m
 ## Installation
 
 ```bash
-composer require masilia/ibexa-mailer
+composer require masilia/ibexa-mailer:^0.1@beta
 ```
+
+Only beta versions exist for now, so Composer needs the `@beta` stability flag; it goes away with the first stable version.
 
 1. Enable the bundle in `config/bundles.php` (Symfony Flex does it), after `MasiliaIbexaAdminKitBundle`:
 
@@ -75,7 +83,7 @@ composer require masilia/ibexa-mailer
 
 ### With Symfony Flex
 
-Add the endpoint of the Masilia recipes once to the `composer.json` of your project, after the one of Ibexa (see the [recipes](https://github.com/MasiliaLabs/recipes)); `composer require masilia/ibexa-mailer` then enables the bundle and writes the two files above. What is left is yours: `framework.mailer.dsn`, the key, the migration, the admin build and the policies.
+Add the endpoint of the Masilia recipes once to the `composer.json` of your project, after the one of Ibexa (see the [recipes](https://github.com/MasiliaLabs/recipes)); `composer require masilia/ibexa-mailer:^0.1@beta` then enables the bundle and writes the two files above. What is left is yours: `framework.mailer.dsn`, the key, the migration, the admin build and the policies.
 
 ## Usage
 
@@ -133,6 +141,55 @@ vendor/bin/phpstan analyse
 cd src/bundle/Resources/public/admin
 MASILIA_ADMIN_KIT=/path/to/ibexa-admin-kit/src/bundle/Resources/public/admin node --experimental-strip-types --import ./test-hooks/register.mjs --test mailer/*.test.ts
 ```
+
+## AI agent skill
+
+This package ships a skill for AI coding agents (Claude Code and other agents that read `SKILL.md` skills): how to install, configure, operate and troubleshoot `masilia/ibexa-mailer`. It lives in [`skills/masilia-ibexa-mailer`](skills/masilia-ibexa-mailer/SKILL.md) and is copied where your agent looks for skills:
+
+```bash
+# For the project (committed with it): from the installed package
+mkdir -p .claude/skills && cp -r vendor/masilia/ibexa-mailer/skills/masilia-ibexa-mailer .claude/skills/
+
+# For all your projects: global
+mkdir -p ~/.claude/skills && cp -r vendor/masilia/ibexa-mailer/skills/masilia-ibexa-mailer ~/.claude/skills/
+```
+
+Restart the agent (or reload its skills) to pick it up. Update the copy after `composer update`.
+
+## The Masilia packages
+
+| Package | What it does |
+| --- | --- |
+| [`masilia/ibexa-admin-kit`](https://github.com/MasiliaLabs/ibexa-admin-kit) | React components in the design of the Ibexa admin, for admin pages |
+| [`masilia/ibexa-sites`](https://github.com/MasiliaLabs/ibexa-sites) | A registry of sites that Ibexa serves without a deploy |
+| [`masilia/ibexa-mailer`](https://github.com/MasiliaLabs/ibexa-mailer) | The mail transport of the project, set in the admin: one per site, on Symfony Mailer |
+| [`masilia/ibexa-ai`](https://github.com/MasiliaLabs/ibexa-ai) | The AI assistant for Ibexa: capabilities, providers, chat, approval flow |
+| [`masilia/ibexa-ai-craft`](https://github.com/MasiliaLabs/ibexa-ai-craft) | The assistant builds sites and pages out of blocks |
+| [`masilia/ibexa-ai-editor`](https://github.com/MasiliaLabs/ibexa-ai-editor) | AI suggestions and image generation in the content editing form |
+| [`masilia/ibexa-blocks`](https://github.com/MasiliaLabs/ibexa-blocks) | Front-office rendering of pages made of blocks, with themes |
+| [`masilia/editorial-toolbox`](https://github.com/MasiliaLabs/editorial-toolbox) | In-context editing toolbar for the front office |
+
+**What requires what** (Composer installs it for you):
+
+- `ibexa-mailer` requires `ibexa-admin-kit` and `ibexa-sites`; it is happy to find `ibexa-ai` (the assistant capabilities `mailer.*`)
+- `ibexa-sites` requires `ibexa-admin-kit`
+- `ibexa-ai` requires `ibexa-admin-kit`
+- `ibexa-ai-editor` requires `ibexa-ai`
+- `ibexa-ai-craft` requires `ibexa-ai`, `ibexa-blocks` and `ibexa-sites`
+- `ibexa-blocks` and `editorial-toolbox` require none of the others; they are happy to find `ibexa-sites` (and each other) when installed.
+
+## Compatibility
+
+| Package version | PHP | Ibexa | Symfony |
+| --- | --- | --- | --- |
+| `latest` | 8.3+ | 5.0 | 7.4 |
+
+## Download
+
+- **Composer** (recommended): `composer require masilia/ibexa-mailer:^0.1@beta` — [ibexa-mailer on Packagist](https://packagist.org/packages/masilia/ibexa-mailer)
+- **Archive** of a release: [GitHub releases](https://github.com/MasiliaLabs/ibexa-mailer/releases) (each release lists what changed)
+- **Source**: `git clone https://github.com/MasiliaLabs/ibexa-mailer.git`
+- What changed between versions: [CHANGELOG.md](CHANGELOG.md)
 
 ## Stay informed
 
