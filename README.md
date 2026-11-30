@@ -55,7 +55,7 @@ composer require masilia/ibexa-mailer
            dsn: 'masilia://default'
    ```
 
-   Nothing changes in the environment: `MAILER_DSN` keeps its value and becomes the fallback. Make the key with `php -r 'echo base64_encode(random_bytes(32));'` and put it in `MAILER_ENCRYPTION_KEY`. When it is empty the key is derived from `APP_SECRET`, and **changing `APP_SECRET` then makes the saved secrets unreadable** (they are asked again on the page); set the key in production.
+   Nothing changes in the environment: `MAILER_DSN` keeps its value and becomes the fallback. Make the key with `php -r 'echo base64_encode(random_bytes(32));'` and put it in `MAILER_ENCRYPTION_KEY`. When it is empty the key is derived from `APP_SECRET`, and **changing `APP_SECRET` then makes the saved secrets unreadable** (they are asked again on the page); set the key in production. A key that is not base64 of 32 bytes is refused with a message that says how to make one, when the mailer is first built (it usually comes from an `%env()`, which cannot be read before run time, so the container still builds).
 
 4. Create the table and build the admin assets:
 
