@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="en" datatype="plaintext" original="file.ext">
+    <body>
+      <trans-unit id="role.policy.masilia_mailer" resname="role.policy.masilia_mailer">
+        <source>Mail transport</source>
+        <target>Mail transport</target>
+        <note>key: role.policy.masilia_mailer</note>
+      </trans-unit>
+      <trans-unit id="role.policy.masilia_mailer.all_functions" resname="role.policy.masilia_mailer.all_functions">
+        <source>Mail transport / All functions</source>
+        <target>Mail transport / All functions</target>
+        <note>key: role.policy.masilia_mailer.all_functions</note>
+      </trans-unit>
+      <trans-unit id="role.policy.masilia_mailer.view" resname="role.policy.masilia_mailer.view">
+        <source>Mail transport / View</source>
+        <target>Mail transport / View</target>
+        <note>key: role.policy.masilia_mailer.view</note>
+      </trans-unit>
+      <trans-unit id="role.policy.masilia_mailer.manage" resname="role.policy.masilia_mailer.manage">
+        <source>Mail transport / Manage</source>
+        <target>Mail transport / Manage</target>
+        <note>key: role.policy.masilia_mailer.manage</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

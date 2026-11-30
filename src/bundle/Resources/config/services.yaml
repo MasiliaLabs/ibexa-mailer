@@ -1,0 +1,60 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Masilia\IbexaMailer\Security\SecretCipher:
+        factory: ['Masilia\IbexaMailer\Security\SecretCipher', 'fromConfiguration']
+        arguments:
+            $configuredKey: '%masilia_ibexa_mailer.encryption_key%'
+            $appSecret: '%kernel.secret%'
+
+    Masilia\IbexaMailer\Provider\StaticProviderCatalog: ~
+    Masilia\Contracts\IbexaMailer\ProviderCatalog:
+        alias: Masilia\IbexaMailer\Provider\StaticProviderCatalog
+
+    Masilia\IbexaMailer\Provider\DsnBuilder: ~
+
+    Masilia\IbexaMailer\Persistence\DoctrineTransportRegistry:
+        arguments:
+            $cache: '@cache.app'
+    Masilia\Contracts\IbexaMailer\TransportRegistry:
+        alias: Masilia\IbexaMailer\Persistence\DoctrineTransportRegistry
+
+    Masilia\IbexaMailer\Transport\ScopeContext: ~
+    Masilia\IbexaMailer\Transport\CurrentSite: ~
+
+    # Every factory of Symfony Mailer but this package's: the transports of the sites are made by the framework's own factories.
+    Masilia\IbexaMailer\Transport\TransportBuilder:
+        arguments:
+            $factories: !tagged_iterator
+                tag: mailer.transport_factory
+                exclude: ['Masilia\IbexaMailer\Transport\MasiliaTransportFactory']
+
+    Masilia\IbexaMailer\Transport\TransportResolver:
+        arguments:
+            $fallbackDsn: '%masilia_ibexa_mailer.fallback_dsn%'
+    Masilia\Contracts\IbexaMailer\MailerStatus:
+        alias: Masilia\IbexaMailer\Transport\TransportResolver
+
+    Masilia\IbexaMailer\Transport\MasiliaTransport: ~
+    # Symfony Mailer reads its factories from this tag (nothing tags a factory by itself): `framework.mailer.dsn: 'masilia://default'` is then understood.
+    Masilia\IbexaMailer\Transport\MasiliaTransportFactory:
+        tags: ['mailer.transport_factory']
+
+    Masilia\Bundle\IbexaMailer\EventListener\QueuedSiteScopeListener: ~
+    Masilia\Bundle\IbexaMailer\Messenger\SiteScopeMiddleware: ~
+
+    Masilia\IbexaMailer\Test\TransportTester: ~
+    Masilia\Contracts\IbexaMailer\TestMailer:
+        alias: Masilia\IbexaMailer\Test\TransportTester
+
+    Masilia\Bundle\IbexaMailer\Command\:
+        resource: '../../Command/'
+
+    Masilia\Bundle\IbexaMailer\Controller\:
+        resource: '../../Controller/'
+        tags: ['controller.service_arguments']
+
+    Masilia\Bundle\IbexaMailer\EventListener\CsrfTokenSubscriber: ~
+    Masilia\Bundle\IbexaMailer\EventListener\MainMenuBuilderListener: ~

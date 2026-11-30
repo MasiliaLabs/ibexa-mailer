@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="en" datatype="plaintext" original="file.ext">
+    <body>
+      <trans-unit id="ui.title" resname="ui.title">
+        <source>ui.title</source>
+        <target>Mail transport</target>
+      </trans-unit>
+      <trans-unit id="ui.intro" resname="ui.intro">
+        <source>ui.intro</source>
+        <target>Which service sends the mail of each site: a default one, and one for a site that needs its own. A site with none saved here sends through the default one, and without any the DSN of the project (MAILER_DSN) is used.</target>
+      </trans-unit>
+      <trans-unit id="ui.assistant" resname="ui.assistant">
+        <source>ui.assistant</source>
+        <target>To read or change the transports with the assistant, ask it: “Which mail transport does each site use?”</target>
+      </trans-unit>
+      <trans-unit id="ui.loading" resname="ui.loading">
+        <source>ui.loading</source>
+        <target>Loading the transports…</target>
+      </trans-unit>
+      <trans-unit id="ui.load_failed" resname="ui.load_failed">
+        <source>ui.load_failed</source>
+        <target>The transports could not be loaded.</target>
+      </trans-unit>
+      <trans-unit id="ui.failed" resname="ui.failed">
+        <source>ui.failed</source>
+        <target>The request failed.</target>
+      </trans-unit>
+      <trans-unit id="list.title" resname="list.title">
+        <source>list.title</source>
+        <target>Default transport and sites</target>
+      </trans-unit>
+      <trans-unit id="list.empty" resname="list.empty">
+        <source>list.empty</source>
+        <target>There is no site yet.</target>
+      </trans-unit>
+      <trans-unit id="column.scope" resname="column.scope">
+        <source>column.scope</source>
+        <target>Site</target>
+      </trans-unit>
+      <trans-unit id="column.provider" resname="column.provider">
+        <source>column.provider</source>
+        <target>Provider</target>
+      </trans-unit>
+      <trans-unit id="column.state" resname="column.state">
+        <source>column.state</source>
+        <target>Mail goes through</target>
+      </trans-unit>
+      <trans-unit id="column.updated" resname="column.updated">
+        <source>column.updated</source>
+        <target>Updated</target>
+      </trans-unit>
+      <trans-unit id="column.actions" resname="column.actions">
+        <source>column.actions</source>
+        <target>Actions</target>
+      </trans-unit>
+      <trans-unit id="scope.default" resname="scope.default">
+        <source>scope.default</source>
+        <target>Default transport</target>
+      </trans-unit>
+      <trans-unit id="scope.default_hint" resname="scope.default_hint">
+        <source>scope.default_hint</source>
+        <target>For every site that has none of its own</target>
+      </trans-unit>
+      <trans-unit id="state.own" resname="state.own">
+        <source>state.own</source>
+        <target>Its own transport</target>
+      </trans-unit>
+      <trans-unit id="state.default" resname="state.default">
+        <source>state.default</source>
+        <target>The default transport</target>
+      </trans-unit>
+      <trans-unit id="state.fallback" resname="state.fallback">
+        <source>state.fallback</source>
+        <target>The DSN of the project</target>
+      </trans-unit>
+      <trans-unit id="state.disabled" resname="state.disabled">
+        <source>state.disabled</source>
+        <target>Disabled</target>
+      </trans-unit>
+      <trans-unit id="action.edit" resname="action.edit">
+        <source>action.edit</source>
+        <target>Set the transport of “%name%”</target>
+      </trans-unit>
+      <trans-unit id="action.test" resname="action.test">
+        <source>action.test</source>
+        <target>Send a test mail by “%name%”</target>
+      </trans-unit>
+      <trans-unit id="action.delete" resname="action.delete">
+        <source>action.delete</source>
+        <target>Delete the transport of “%name%”</target>
+      </trans-unit>
+      <trans-unit id="action.save" resname="action.save">
+        <source>action.save</source>
+        <target>Save</target>
+      </trans-unit>
+      <trans-unit id="action.saving" resname="action.saving">
+        <source>action.saving</source>
+        <target>Saving…</target>
+      </trans-unit>
+      <trans-unit id="action.cancel" resname="action.cancel">
+        <source>action.cancel</source>
+        <target>Cancel</target>
+      </trans-unit>
+      <trans-unit id="action.close" resname="action.close">
+        <source>action.close</source>
+        <target>Close</target>
+      </trans-unit>
+      <trans-unit id="action.send" resname="action.send">
+        <source>action.send</source>
+        <target>Send</target>
+      </trans-unit>
+      <trans-unit id="action.sending" resname="action.sending">
+        <source>action.sending</source>
+        <target>Sending…</target>
+      </trans-unit>
+      <trans-unit id="action.try" resname="action.try">
+        <source>action.try</source>
+        <target>Send a test mail</target>
+      </trans-unit>
+      <trans-unit id="action.confirm_delete" resname="action.confirm_delete">
+        <source>action.confirm_delete</source>
+        <target>Delete</target>
+      </trans-unit>
+      <trans-unit id="form.title" resname="form.title">
+        <source>form.title</source>
+        <target>Transport of “%name%”</target>
+      </trans-unit>
+      <trans-unit id="form.provider" resname="form.provider">
+        <source>form.provider</source>
+        <target>Provider</target>
+      </trans-unit>
+      <trans-unit id="form.variant" resname="form.variant">
+        <source>form.variant</source>
+        <target>Connection</target>
+      </trans-unit>
+      <trans-unit id="form.enabled" resname="form.enabled">
+        <source>form.enabled</source>
+        <target>Active</target>
+      </trans-unit>
+      <trans-unit id="form.enabled.on" resname="form.enabled.on">
+        <source>form.enabled.on</source>
+        <target>On</target>
+      </trans-unit>
+      <trans-unit id="form.enabled.off" resname="form.enabled.off">
+        <source>form.enabled.off</source>
+        <target>Off</target>
+      </trans-unit>
+      <trans-unit id="form.enabled.hint" resname="form.enabled.hint">
+        <source>form.enabled.hint</source>
+        <target>A transport that is off is kept, and the site sends through the default one.</target>
+      </trans-unit>
+      <trans-unit id="form.not_installed" resname="form.not_installed">
+        <source>form.not_installed</source>
+        <target>%label% (not installed)</target>
+      </trans-unit>
+      <trans-unit id="form.install" resname="form.install">
+        <source>form.install</source>
+        <target>This provider is not installed. Install its bridge, then reload this page:</target>
+      </trans-unit>
+      <trans-unit id="form.secret.set" resname="form.secret.set">
+        <source>form.secret.set</source>
+        <target>A value is saved</target>
+      </trans-unit>
+      <trans-unit id="form.secret.keep" resname="form.secret.keep">
+        <source>form.secret.keep</source>
+        <target>Leave empty to keep the saved value.</target>
+      </trans-unit>
+      <trans-unit id="form.required" resname="form.required">
+        <source>form.required</source>
+        <target>This field is required.</target>
+      </trans-unit>
+      <trans-unit id="form.number" resname="form.number">
+        <source>form.number</source>
+        <target>A whole number is expected.</target>
+      </trans-unit>
+      <trans-unit id="form.fix" resname="form.fix">
+        <source>form.fix</source>
+        <target>Some fields need your attention.</target>
+      </trans-unit>
+      <trans-unit id="variant.smtp" resname="variant.smtp">
+        <source>variant.smtp</source>
+        <target>SMTP</target>
+      </trans-unit>
+      <trans-unit id="variant.smtps" resname="variant.smtps">
+        <source>variant.smtps</source>
+        <target>SMTP over TLS</target>
+      </trans-unit>
+      <trans-unit id="variant.api" resname="variant.api">
+        <source>variant.api</source>
+        <target>API</target>
+      </trans-unit>
+      <trans-unit id="variant.https" resname="variant.https">
+        <source>variant.https</source>
+        <target>HTTPS API</target>
+      </trans-unit>
+      <trans-unit id="variant.sandbox" resname="variant.sandbox">
+        <source>variant.sandbox</source>
+        <target>Sandbox API</target>
+      </trans-unit>
+      <trans-unit id="variant.sendmail" resname="variant.sendmail">
+        <source>variant.sendmail</source>
+        <target>Sendmail</target>
+      </trans-unit>
+      <trans-unit id="variant.native" resname="variant.native">
+        <source>variant.native</source>
+        <target>PHP sendmail_path</target>
+      </trans-unit>
+      <trans-unit id="variant.null" resname="variant.null">
+        <source>variant.null</source>
+        <target>None</target>
+      </trans-unit>
+      <trans-unit id="field.host" resname="field.host">
+        <source>field.host</source>
+        <target>Host</target>
+      </trans-unit>
+      <trans-unit id="field.port" resname="field.port">
+        <source>field.port</source>
+        <target>Port</target>
+      </trans-unit>
+      <trans-unit id="field.username" resname="field.username">
+        <source>field.username</source>
+        <target>Username</target>
+      </trans-unit>
+      <trans-unit id="field.password" resname="field.password">
+        <source>field.password</source>
+        <target>Password</target>
+      </trans-unit>
+      <trans-unit id="field.verify_peer" resname="field.verify_peer">
+        <source>field.verify_peer</source>
+        <target>Verify the certificate of the server</target>
+      </trans-unit>
+      <trans-unit id="field.local_domain" resname="field.local_domain">
+        <source>field.local_domain</source>
+        <target>Local domain (EHLO)</target>
+      </trans-unit>
+      <trans-unit id="field.command" resname="field.command">
+        <source>field.command</source>
+        <target>Command</target>
+      </trans-unit>
+      <trans-unit id="field.access_key_id" resname="field.access_key_id">
+        <source>field.access_key_id</source>
+        <target>Access key ID</target>
+      </trans-unit>
+      <trans-unit id="field.secret_access_key" resname="field.secret_access_key">
+        <source>field.secret_access_key</source>
+        <target>Secret access key</target>
+      </trans-unit>
+      <trans-unit id="field.region" resname="field.region">
+        <source>field.region</source>
+        <target>Region</target>
+      </trans-unit>
+      <trans-unit id="field.session_token" resname="field.session_token">
+        <source>field.session_token</source>
+        <target>Session token</target>
+      </trans-unit>
+      <trans-unit id="field.api_key" resname="field.api_key">
+        <source>field.api_key</source>
+        <target>API key</target>
+      </trans-unit>
+      <trans-unit id="field.domain" resname="field.domain">
+        <source>field.domain</source>
+        <target>Domain</target>
+      </trans-unit>
+      <trans-unit id="field.smtp_username" resname="field.smtp_username">
+        <source>field.smtp_username</source>
+        <target>SMTP username</target>
+      </trans-unit>
+      <trans-unit id="field.smtp_password" resname="field.smtp_password">
+        <source>field.smtp_password</source>
+        <target>SMTP password</target>
+      </trans-unit>
+      <trans-unit id="field.smtp_api_key" resname="field.smtp_api_key">
+        <source>field.smtp_api_key</source>
+        <target>API key</target>
+      </trans-unit>
+      <trans-unit id="field.server_token" resname="field.server_token">
+        <source>field.server_token</source>
+        <target>Server token</target>
+      </trans-unit>
+      <trans-unit id="field.message_stream" resname="field.message_stream">
+        <source>field.message_stream</source>
+        <target>Message stream</target>
+      </trans-unit>
+      <trans-unit id="field.public_key" resname="field.public_key">
+        <source>field.public_key</source>
+        <target>Public key</target>
+      </trans-unit>
+      <trans-unit id="field.private_key" resname="field.private_key">
+        <source>field.private_key</source>
+        <target>Private key</target>
+      </trans-unit>
+      <trans-unit id="field.sandbox" resname="field.sandbox">
+        <source>field.sandbox</source>
+        <target>Sandbox mode</target>
+      </trans-unit>
+      <trans-unit id="field.api_token" resname="field.api_token">
+        <source>field.api_token</source>
+        <target>API token</target>
+      </trans-unit>
+      <trans-unit id="field.project_id" resname="field.project_id">
+        <source>field.project_id</source>
+        <target>Project ID</target>
+      </trans-unit>
+      <trans-unit id="field.token" resname="field.token">
+        <source>field.token</source>
+        <target>Token</target>
+      </trans-unit>
+      <trans-unit id="field.api_version" resname="field.api_version">
+        <source>field.api_version</source>
+        <target>API version</target>
+      </trans-unit>
+      <trans-unit id="field.disable_tracking" resname="field.disable_tracking">
+        <source>field.disable_tracking</source>
+        <target>Disable tracking</target>
+      </trans-unit>
+      <trans-unit id="field.resource_name" resname="field.resource_name">
+        <source>field.resource_name</source>
+        <target>Resource name</target>
+      </trans-unit>
+      <trans-unit id="field.inboxId" resname="field.inboxId">
+        <source>field.inboxId</source>
+        <target>Inbox ID</target>
+      </trans-unit>
+      <trans-unit id="field.client_id" resname="field.client_id">
+        <source>field.client_id</source>
+        <target>Client ID</target>
+      </trans-unit>
+      <trans-unit id="field.client_secret" resname="field.client_secret">
+        <source>field.client_secret</source>
+        <target>Client secret</target>
+      </trans-unit>
+      <trans-unit id="field.tenantId" resname="field.tenantId">
+        <source>field.tenantId</source>
+        <target>Tenant ID</target>
+      </trans-unit>
+      <trans-unit id="field.authEndpoint" resname="field.authEndpoint">
+        <source>field.authEndpoint</source>
+        <target>Authentication endpoint</target>
+      </trans-unit>
+      <trans-unit id="field.noSave" resname="field.noSave">
+        <source>field.noSave</source>
+        <target>Do not keep a copy in the sent items</target>
+      </trans-unit>
+      <trans-unit id="test.title" resname="test.title">
+        <source>test.title</source>
+        <target>Test mail</target>
+      </trans-unit>
+      <trans-unit id="test.intro" resname="test.intro">
+        <source>test.intro</source>
+        <target>Sends one mail by the transport of “%name%”.</target>
+      </trans-unit>
+      <trans-unit id="test.draft" resname="test.draft">
+        <source>test.draft</source>
+        <target>It uses the transport as it is in the form, not the one that is saved.</target>
+      </trans-unit>
+      <trans-unit id="test.to" resname="test.to">
+        <source>test.to</source>
+        <target>To</target>
+      </trans-unit>
+      <trans-unit id="test.from" resname="test.from">
+        <source>test.from</source>
+        <target>From</target>
+      </trans-unit>
+      <trans-unit id="test.from.hint" resname="test.from.hint">
+        <source>test.from.hint</source>
+        <target>The email address of the site, when there is one.</target>
+      </trans-unit>
+      <trans-unit id="test.sent" resname="test.sent">
+        <source>test.sent</source>
+        <target>The test mail was sent from %from% to %to%.</target>
+      </trans-unit>
+      <trans-unit id="test.failed" resname="test.failed">
+        <source>test.failed</source>
+        <target>The mail was not sent: %message%</target>
+      </trans-unit>
+      <trans-unit id="test.invalid" resname="test.invalid">
+        <source>test.invalid</source>
+        <target>The test mail cannot be sent.</target>
+      </trans-unit>
+      <trans-unit id="flash.saved" resname="flash.saved">
+        <source>flash.saved</source>
+        <target>The transport of “%name%” was saved.</target>
+      </trans-unit>
+      <trans-unit id="flash.deleted" resname="flash.deleted">
+        <source>flash.deleted</source>
+        <target>The transport of “%name%” was deleted.</target>
+      </trans-unit>
+      <trans-unit id="delete.title" resname="delete.title">
+        <source>delete.title</source>
+        <target>Delete the transport of “%name%”</target>
+      </trans-unit>
+      <trans-unit id="delete.text.site" resname="delete.text.site">
+        <source>delete.text.site</source>
+        <target>The site will send through the default transport again.</target>
+      </trans-unit>
+      <trans-unit id="delete.text.default" resname="delete.text.default">
+        <source>delete.text.default</source>
+        <target>Sites without a transport of their own will send through the DSN of the project.</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.placeholder" resname="ids.dropdown.placeholder">
+        <source>ids.dropdown.placeholder</source>
+        <target>Select an item</target>
+      </trans-unit>
+      <trans-unit id="ids.dropdown.search.placeholder" resname="ids.dropdown.search.placeholder">
+        <source>ids.dropdown.search.placeholder</source>
+        <target>Search…</target>
+      </trans-unit>
+      <trans-unit id="ids.clear_btn.label" resname="ids.clear_btn.label">
+        <source>ids.clear_btn.label</source>
+        <target>Clear</target>
+      </trans-unit>
+      <trans-unit id="menu.mailer" resname="menu.mailer">
+        <source>menu.mailer</source>
+        <target>Mail transport</target>
+      </trans-unit>
+      <trans-unit id="mailer.title" resname="mailer.title">
+        <source>mailer.title</source>
+        <target>Mail transport</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

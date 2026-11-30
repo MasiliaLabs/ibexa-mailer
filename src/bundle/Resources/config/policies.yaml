@@ -1,0 +1,5 @@
+# The mail transports. "manage" changes them and sends the test mail: a transport decides which provider carries the mail of a site and
+# holds its credentials.
+masilia_mailer:
+    view: ~
+    manage: ~

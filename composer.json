@@ -1,0 +1,108 @@
+{
+    "name": "masilia/ibexa-mailer",
+    "description": "The mail transport of an Ibexa 5 project, set in the admin instead of environment variables: one configuration per site, on Symfony Mailer and its bridges",
+    "keywords": [
+        "ibexa",
+        "ibexa-dxp",
+        "ibexa-5",
+        "symfony-bundle",
+        "mailer",
+        "smtp",
+        "email",
+        "admin-ui"
+    ],
+    "homepage": "https://github.com/MasiliaLabs/ibexa-mailer",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "MasiliaLabs",
+            "homepage": "https://github.com/MasiliaLabs"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/MasiliaLabs/ibexa-mailer/issues",
+        "source": "https://github.com/MasiliaLabs/ibexa-mailer",
+        "security": "https://github.com/MasiliaLabs/ibexa-mailer/security/policy"
+    },
+    "type": "ibexa-bundle",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/MasiliaLabs/ibexa-dev-tools"
+        }
+    ],
+    "require": {
+        "php": ">=8.3",
+        "ext-sodium": "*",
+        "doctrine/doctrine-bundle": "^2.13",
+        "doctrine/doctrine-migrations-bundle": "^3.4",
+        "doctrine/orm": "^2.20 || ^3.0",
+        "ibexa/admin-ui": "^5.0",
+        "ibexa/core": "^5.0",
+        "masilia/ibexa-admin-kit": "^0.2",
+        "masilia/ibexa-sites": "^0.3",
+        "psr/cache": "^3.0",
+        "psr/log": "^3.0",
+        "symfony/config": "^7.4",
+        "symfony/console": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/event-dispatcher": "^7.4",
+        "symfony/framework-bundle": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/mailer": "^7.4",
+        "symfony/messenger": "^7.4",
+        "symfony/mime": "^7.4",
+        "symfony/routing": "^7.4",
+        "symfony/security-core": "^7.4",
+        "symfony/security-csrf": "^7.4",
+        "symfony/yaml": "^7.4"
+    },
+    "require-dev": {
+        "masilia/ibexa-ai": "^3.0",
+        "masilia/ibexa-dev-tools": "^0.2",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5",
+        "symfony/amazon-mailer": "^7.4",
+        "symfony/brevo-mailer": "^7.4",
+        "symfony/cache": "^7.4",
+        "symfony/google-mailer": "^7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Masilia\\Bundle\\IbexaMailer\\": "src/bundle/",
+            "Masilia\\Contracts\\IbexaMailer\\": "src/contracts/",
+            "Masilia\\IbexaMailer\\": "src/lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Masilia\\IbexaMailer\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "phpunit": "phpunit",
+        "phpstan": "phpstan analyse --memory-limit=1G",
+        "test": [
+            "@phpunit",
+            "@phpstan"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    },
+    "suggest": {
+        "masilia/ibexa-ai": "The assistant lists, configures and tests the transports (mailer.* capabilities)",
+        "symfony/amazon-mailer": "Amazon SES transport",
+        "symfony/brevo-mailer": "Brevo transport",
+        "symfony/google-mailer": "Gmail transport",
+        "symfony/mailgun-mailer": "Mailgun transport",
+        "symfony/postmark-mailer": "Postmark transport",
+        "symfony/sendgrid-mailer": "Sendgrid transport"
+    }
+}
