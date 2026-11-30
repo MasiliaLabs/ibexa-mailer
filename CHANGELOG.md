@@ -4,6 +4,10 @@ All notable changes to `masilia/ibexa-mailer` are documented here. The format fo
 
 ## [Unreleased]
 
+## [0.1.0-beta.1] - 2026-11-30
+
+First public version, a beta: the API of the contracts and the table `masilia_mail_transport` may still change before 0.1.0.
+
 ### Added
 - First version: the mail transport of a project is set in the admin instead of `MAILER_DSN`. One transport per site of the registry of `masilia/ibexa-sites`, plus a default one; the DSN of the project stays as the fallback (`masilia_ibexa_mailer.fallback_dsn`, with `framework.mailer.dsn: 'masilia://default'`).
 - The catalog of the transports of Symfony Mailer 7.4 (SMTP, Sendmail, PHP's `sendmail_path`, none, and the 20 bridges), each with its variants and fields; a bridge that is not installed shows its `composer require` and cannot be saved.
@@ -13,3 +17,6 @@ All notable changes to `masilia/ibexa-mailer` are documented here. The format fo
 - A transport that cannot be used (disabled, a bridge removed, secrets that cannot be decrypted, settings the provider refuses) is passed over and logged; the mail goes out by the next level.
 - The console commands `masilia:mailer:status` and `masilia:mailer:test`.
 - With `masilia/ibexa-ai`, the capabilities `mailer.list`, `mailer.configure` (refuses a secret) and `mailer.test`.
+
+[Unreleased]: https://github.com/MasiliaLabs/ibexa-mailer/compare/0.1.0-beta.1...HEAD
+[0.1.0-beta.1]: https://github.com/MasiliaLabs/ibexa-mailer/releases/tag/0.1.0-beta.1
