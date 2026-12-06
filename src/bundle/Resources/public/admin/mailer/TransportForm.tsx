@@ -1,11 +1,7 @@
 import React, { useState } from 'react';
 
-import { Alert } from '@masilia-admin-kit/Alert';
-import { Dialog } from '@masilia-admin-kit/Dialog';
-import { DropdownField } from '@masilia-admin-kit/Dropdown';
-import { TextField } from '@masilia-admin-kit/Field';
+import { Alert, Dialog, DropdownField, TextField, ToggleField } from '@masilia-admin-kit';
 import { Button } from '@masilia-admin-kit/ids';
-import { ToggleField } from '@masilia-admin-kit/Toggle';
 import type { Api } from './api';
 import { bodyOf, composerCommand, draftOf, emptyDraft, errorsOfProblems, fieldsOf, isOn, valueOf, validate, withProvider } from './form';
 import type { Draft } from './form';
