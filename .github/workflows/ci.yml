@@ -26,6 +26,8 @@ jobs:
             - uses: actions/checkout@v4
               with:
                   repository: MasiliaLabs/ibexa-admin-kit
+                  # A tag of the kit, not its main branch: the CI tests the version that the package says it works with. Move it when the kit does.
+                  ref: 1.0.0-rc.1
                   path: ibexa-admin-kit
             - uses: actions/setup-node@v4
               with:
