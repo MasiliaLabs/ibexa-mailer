@@ -1,10 +1,7 @@
 import React, { useState } from 'react';
 
-import { Alert } from '@masilia-admin-kit/Alert';
-import { Dialog } from '@masilia-admin-kit/Dialog';
-import { TextField } from '@masilia-admin-kit/Field';
+import { Alert, Dialog, Muted, TextField } from '@masilia-admin-kit';
 import { Button } from '@masilia-admin-kit/ids';
-import { Muted } from '@masilia-admin-kit/Layout';
 import type { Api } from './api';
 import { errorsOfProblems } from './form';
 import { t } from './messages';

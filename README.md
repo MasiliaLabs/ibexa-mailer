@@ -33,10 +33,10 @@ Today the whole mail of a project (the newsletter, the forms, the confirmation m
 ## Installation
 
 ```bash
-composer require masilia/ibexa-mailer:^0.1@beta
+composer require masilia/ibexa-mailer:^1.0@rc
 ```
 
-Only beta versions exist for now, so Composer needs the `@beta` stability flag; it goes away with the first stable version.
+Only a release candidate exists for now, so Composer needs the `@rc` stability flag; it goes away with the first stable version.
 
 1. Enable the bundle in `config/bundles.php` (Symfony Flex does it), after `MasiliaIbexaAdminKitBundle`:
 
@@ -83,7 +83,7 @@ Only beta versions exist for now, so Composer needs the `@beta` stability flag; 
 
 ### With Symfony Flex
 
-Add the endpoint of the Masilia recipes once to the `composer.json` of your project, after the one of Ibexa (see the [recipes](https://github.com/MasiliaLabs/recipes)); `composer require masilia/ibexa-mailer:^0.1@beta` then enables the bundle and writes the two files above. What is left is yours: `framework.mailer.dsn`, the key, the migration, the admin build and the policies.
+Add the endpoint of the Masilia recipes once to the `composer.json` of your project, after the one of Ibexa (see the [recipes](https://github.com/MasiliaLabs/recipes)); `composer require masilia/ibexa-mailer:^1.0@rc` then enables the bundle and writes the two files above. What is left is yours: `framework.mailer.dsn`, the key, the migration, the admin build and the policies.
 
 ## Usage
 
@@ -186,7 +186,7 @@ Restart the agent (or reload its skills) to pick it up. Update the copy after `c
 
 ## Download
 
-- **Composer** (recommended): `composer require masilia/ibexa-mailer:^0.1@beta` — [ibexa-mailer on Packagist](https://packagist.org/packages/masilia/ibexa-mailer)
+- **Composer** (recommended): `composer require masilia/ibexa-mailer:^1.0@rc` — [ibexa-mailer on Packagist](https://packagist.org/packages/masilia/ibexa-mailer)
 - **Archive** of a release: [GitHub releases](https://github.com/MasiliaLabs/ibexa-mailer/releases) (each release lists what changed)
 - **Source**: `git clone https://github.com/MasiliaLabs/ibexa-mailer.git`
 - What changed between versions: [CHANGELOG.md](CHANGELOG.md)

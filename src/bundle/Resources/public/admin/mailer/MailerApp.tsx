@@ -1,10 +1,6 @@
 import React, { useMemo } from 'react';
 
-import { AdminProviders } from '@masilia-admin-kit/AdminProviders';
-import { Alert } from '@masilia-admin-kit/Alert';
-import { Notice } from '@masilia-admin-kit/Notice';
-import { Spinner } from '@masilia-admin-kit/Spinner';
-import { Muted } from '@masilia-admin-kit/Layout';
+import { AdminProviders, Alert, Muted, Notice, Spinner } from '@masilia-admin-kit';
 import { apiBase, createApi } from './api';
 import { t } from './messages';
 import { ScopesTable } from './ScopesTable';
