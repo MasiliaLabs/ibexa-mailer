@@ -4,6 +4,10 @@ All notable changes to `masilia/ibexa-mailer` are documented here. The format fo
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-07
+
+First stable version: identical to 1.0.0-rc.1, which nobody found a defect in. What the contracts (`src/contracts`), the configuration, the console commands, the routes, the policies and the assistant capabilities promise is now covered by Semantic Versioning: a break needs a new major version. The classes of `src/lib` and `src/bundle` are `@internal`. The details of the work are in the entry of 1.0.0-rc.1 below, and [UPGRADE.md](UPGRADE.md) says what to change when moving from the betas. A project that required the candidate with `^1.0@rc` can write `^1.0`.
+
 ## [1.0.0-rc.1] - 2026-12-06
 
 First release candidate of 1.0: what the contracts (`src/contracts`), the configuration, the console commands, the routes, the policies and the assistant capabilities promise is meant to stay the same in 1.0, and only a defect found in the candidate changes it. The classes of `src/lib` and `src/bundle` are `@internal`. Install it with `composer require masilia/ibexa-mailer:^1.0@rc`; the stable 1.0.0 follows when nobody has found one. See [UPGRADE.md](UPGRADE.md) to move from the betas.
@@ -31,7 +35,8 @@ First public version, a beta: the API of the contracts and the table `masilia_ma
 - The console commands `masilia:mailer:status` and `masilia:mailer:test`.
 - With `masilia/ibexa-ai`, the capabilities `mailer.list`, `mailer.configure` (refuses a secret) and `mailer.test`.
 
-[Unreleased]: https://github.com/MasiliaLabs/ibexa-mailer/compare/1.0.0-rc.1...HEAD
+[Unreleased]: https://github.com/MasiliaLabs/ibexa-mailer/compare/1.0.0...HEAD
+[1.0.0]: https://github.com/MasiliaLabs/ibexa-mailer/compare/1.0.0-rc.1...1.0.0
 [1.0.0-rc.1]: https://github.com/MasiliaLabs/ibexa-mailer/compare/0.1.0-beta.2...1.0.0-rc.1
 [0.1.0-beta.2]: https://github.com/MasiliaLabs/ibexa-mailer/compare/0.1.0-beta.1...0.1.0-beta.2
 [0.1.0-beta.1]: https://github.com/MasiliaLabs/ibexa-mailer/releases/tag/0.1.0-beta.1
